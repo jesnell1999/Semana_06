@@ -4,23 +4,338 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>App comida | index</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/main_styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <nav>
+    <header class="header_contenedor">
+        <nav
+        class="header_container display_flex justify_content-space_between align_items-center">
             <img src="img/logo.svg" alt="logo" srcset="" width="674" height="650"
             class="logo">
-            <div>
-                <a href="#">
+            <div
+            class="display_flex justify_content-space_between align_items-center gap-4">
+                <a href="#"
+                class="link text_dec-none ">
                     Iniciar Sesión
                 </a>
-                <a href="#">
+                <a href="#"
+                class="link text_dec-none ">
                     Crear Cuenta
                 </a>
-                <a href="#" class="button">Registrar Restaurant</a>
+                <a href="#"
+                class="button text_dec-none ">
+                    Registrar Restaurant
+                </a>
             </div>
         </nav>
     </header>
+    <main>
+        <section class="form
+        margin display_flex justify_content-space_between align_items-center gap-10">
+            <form action=""
+            class="container_form display_flex flex_dir-column">
+                    <h2 class="text_a-center">
+                        Encuentra y pide comida de tu Restaurant Favorito
+                    </h2>
+                    <div class="form_input">
+                    <div>
+                        <label for="">Restaurant</label><br>
+                        <input type="text" placeholder="Tacos Mexico">
+                    </div>
+                    <div>
+                        <label for="">Platillo</label><br>
+                        <input type="text" placeholder="Pizza, Ensalada, Hamburgesa">
+                    </div>
+                    <button class="form">Buscar</button>
+                </div>
+            </form>
+            <img src="img/dibujo_repartidor.svg" alt="repartidor" srcset="" width="159" height="150"
+            class="img_form">
+        </section>
+        <section class="tutorial
+        flex_dir-column text_a-center align_items-center">
+            <h2 class="text_a-center">
+                ¿Como funciona?
+            </h2>
+            <span class="">tan facil como 1, 2 y 3.</span>
+            <div class="tutorial_img
+            margin justify_content-space_between gap-4">
+                <img class=""
+                src="img/paso_1.png" alt="" width="993" height="1632">
+                <img class=""
+                src="img/paso_2.png" alt="" srcset="" width="993" height="1632">
+                <img class=""
+                src="img/paso_3.png" alt="" srcset="" width="993" height="1632">
+            </div>
+        </section>
+        <section class="testimonial
+        margin">
+            <h2 class="text_a-center">
+                Testimoniales
+            </h2>
+            <div class="testimonial_grid grid">
+                <article class="card">
+                    <header class="article_header display_flex align_items-center gap-4">
+                        <img class="autor_img"
+                        src="img/testimonial1.jpg" alt="" srcset="" width="237" height="237">
+                        <div class="article_autor display_flex">
+                            <p>Juan perez</p>
+                            <img class="stars"
+                            src="img/estrellas.png" alt="" srcset="" width="178" height="79">
+                        </div>
+                    </header>
+                    <p class="autor_feedback">
+                        Una excelente app, puedo seleccionar de una imagen una gran cantidad de opcicones
+                        y pagar en tarjeta o efectivo segun me convenga.
+                    </p>
+                </article>
+                <article class="card">
+                    <header class="article_header display_flex align_items-center gap-4">
+                            <img class="autor_img"
+                            src="img/testimonial5.jpg" alt="" srcset="" width="237" height="237">
+                        <div>
+                            <p>Itzel Cruz</p>
+                            <img class="stars"
+                            src="img/estrellas.png" alt="" srcset="" width="178" height="79">
+                            </div>
+                    </header>
+                    <p  class="autor_feedback">Una excelente app, puedo seleccionar de una gran cantidad.</p>
+                </article>
+                <article class="card">
+                    <header class="article_header display_flex align_items-center gap-4">
+                        <img class="autor_img"
+                        src="img/testimonial4.jpg" alt="" srcset="" width="237" height="237">
+                        <div class="article_autor display_flex">
+                            <p>Rocio Rodriguez</p>
+                            <img class="stars"
+                            src="img/estrellas.png" alt="" srcset="" width="178" height="79">
+                        </div>
+                    </header>
+                    <p class="autor_feedback">
+                        Una excelente app, puedo seleccionar de una imagen una gran cantidad de opcicones
+                        y pagar en tarjeta o efectivo segun me convenga.
+                    </p>
+                </article>
+                <article class="card">
+                    <header class="article_header display_flex align_items-center gap-4">
+                        <img class="autor_img"
+                        src="img/testimonial2.jpg" alt="" srcset="" width="237" height="237">
+                        <div class="article_autor display_flex">
+                            <p>Cinthia V</p>
+                            <img class="stars"
+                            src="img/estrellas.png" alt="" srcset="" width="178" height="79">
+                        </div>
+                    </header>
+                    <p class="autor_feedback">
+                        Una excelente app, puedo seleccionar de una imagen una gran cantidad de opcicones
+                        y pagar en tarjeta o efectivo segun me convenga.
+                    </p>
+                </article>
+                <article class="card">
+                    <header class="article_header display_flex align_items-center gap-4">
+                        <img class="autor_img"
+                        src="img/testimonial3.jpg" alt="" srcset="" width="237" height="237">
+                        <div class="article_autor display_flex">
+                            <p>Jose Hernadez</p>
+                            <img class="stars"
+                            src="img/estrellas.png" alt="" srcset="" width="178" height="79">
+                        </div>
+                    </header>
+                    <p class="autor_feedback">
+                        Una excelente app, puedo seleccionar de una imagen una gran cantidad de opcicones
+                        y pagar en tarjeta o efectivo segun me convenga.
+                    </p>
+                </article>
+            </div>
+        </section>
+        <section class="ratings">
+            <h2 class="text_a-center">
+                Restaurantes favoritos
+            </h2>
+            <div class="favorite_grid margin grid">
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+                <article class="favorite display_flex align_items-center gap-4">
+                    <img class="favorite_img"
+                    src="img/logo_ensaladas.png" alt="" srcset="" width="402" height="360">
+                    <div class="favorite_content">
+                        <img src="img/estrellas.png" alt="" srcset="">
+                        <p class="favorite_title">
+                        Green ensaladas
+                        </p>
+                        <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laboriosam sequi doloribus, quos quo ullam! Pariatur impedit rerum, laboriosam dolorem eos minima adipisci odio architecto voluptatem atque aliquid ratione quos.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="repartidores">
+            <h2 class="text_a-center">
+                Gana dinero con AppComida
+            </h2>
+            <div class="repartidores_grid
+            margin display_flex justify_content-space_between align_items-center gap-10">
+            <img src="img/repartidor.jpg" alt="" srcset="">
+            <div class="repartidores_text">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate fugit magnam expedita animi provident at, optio possimus sint iusto amet in dolores quia perferendis distinctio, neque excepturi! Nobis, sit quisquam.
+                </p>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate fugit magnam expedita animi provident at, optio possimus sint iusto amet in dolores quia perferendis distinctio, neque excepturi! Nobis, sit quisquam.
+                </p>
+                <button class="repartidores_enlace">Mas información</button>
+            </div>
+        </section>
+        <footer>
+            <section class="footer_grid
+            margin display_flex justify_content-space_between gap-10">
+                <div class="">
+                    <h2>Nosotros</h2>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolores saepe, nisi nostrum ipsa consequuntur eveniet? Dolor doloribus non consequatur, labore ad ipsa quod, esse illum autem error recusandae cupiditate totam.
+                    </p>
+                </div>
+                <div>
+                    <h2>Navegacion</h2>
+                    <ul class="footer_list text_a-left">
+                        <li>Enlace 1</li>
+                        <li>Enlace 2</li>
+                        <li>Enlace 3</li>
+                        <li>Enlace 4</li>
+                        <li>Enlace 5</li>
+                        <li>Enlace 6</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contacto</h2>
+                    <p>
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quia, consequatur alias vel delectus tempore at, earum placeat reiciendis aliquam possimus voluptate rerum dicta omnis ipsum corrupti consequuntur laboriosam harum voluptas?
+                    </p>
+                </div>
+            </section>
+            <p class="footer text_a-center">
+                AppComida. Todos los derechos Reservados
+            </p>
+        </footer>
+    </main>
 </body>
 </html>
